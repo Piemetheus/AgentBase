@@ -66,4 +66,9 @@ module.exports = {
       { x: 410, y: 220, type: 'link', path: '/Applications' },
     ],
   },
+
+  linux: {
+    target: ['AppImage'],
+    category: 'Development',
+  },
 };
